@@ -1,0 +1,122 @@
+{
+  "slug": "boardgalaxy",
+  "name": "BoardGalaxy: Offline Games",
+  "shortName": "BoardGalaxy",
+  "initials": "BG",
+  "status": "In development",
+  "category": "Board & strategy",
+  "platform": "Android (planned release)",
+  "tagline": "Classic board games. One collection.",
+  "summary": "Four familiar board games in one offline collection: Ludo, Chess, Carrom and Snakes & Ladders.",
+  "description": "Enjoy Ludo, Chess, Carrom and Snakes & Ladders in a single Android game. Gameplay is designed for offline use; advertisements require connectivity.",
+  "icon": "icon.svg",
+  "stores": {
+    "googlePlay": null,
+    "appStore": null
+  },
+  "screenshots": [
+    {
+      "caption": "Main menu",
+      "image": null
+    },
+    {
+      "caption": "Ludo gameplay",
+      "image": null
+    },
+    {
+      "caption": "Chess gameplay",
+      "image": null
+    },
+    {
+      "caption": "Carrom gameplay",
+      "image": null
+    },
+    {
+      "caption": "Snakes & Ladders",
+      "image": null
+    },
+    {
+      "caption": "Player selection",
+      "image": null
+    }
+  ],
+  "modes": [
+    {
+      "name": "Ludo",
+      "icon": "icons/ludo.svg",
+      "initials": "L",
+      "players": "2–6 players",
+      "description": "Roll the dice, move your pieces around the board and race to bring them all home. Choose a human or computer-controlled player for every seat."
+    },
+    {
+      "name": "Chess",
+      "icon": "icons/chess.svg",
+      "initials": "CH",
+      "players": "2 players",
+      "description": "Plan moves, protect your king and outplay your opponent. Either seat can be human or computer-controlled.",
+      "difficulty": [
+        "Easy",
+        "Medium",
+        "Hard"
+      ]
+    },
+    {
+      "name": "Carrom",
+      "icon": "icons/carrom.svg",
+      "initials": "C",
+      "players": "2–4 players",
+      "description": "Aim your striker and pocket the pieces. Every player can be human or computer-controlled.",
+      "difficulty": [
+        "Easy",
+        "Medium",
+        "Hard"
+      ]
+    },
+    {
+      "name": "Snakes & Ladders",
+      "icon": "icons/snakes-and-ladders.svg",
+      "initials": "S",
+      "players": "2–6 players",
+      "description": "Guide mouse pieces to the finish. Climb ladders and avoid snakes. Every player can be human or computer-controlled. Higher difficulty increases snakes and reduces ladders.",
+      "difficulty": [
+        "Easy",
+        "Medium",
+        "Hard"
+      ]
+    }
+  ],
+  "facts": [
+    [
+      "Platform",
+      "Android (planned release)"
+    ],
+    [
+      "Release status",
+      "Preparing for release"
+    ],
+    [
+      "Connectivity",
+      "Offline gameplay; ads require internet"
+    ]
+  ],
+  "faq": [
+    [
+      "Can I play offline?",
+      "Yes. Gameplay is designed for offline use; ads require connectivity."
+    ],
+    [
+      "Can I play against bots?",
+      "Yes. Each supported player seat can be human or computer-controlled."
+    ],
+    [
+      "When will the game be available?",
+      "The first release is in preparation. Store links will be added when available."
+    ]
+  ],
+  "changelog": [
+    [
+      "First release",
+      "In preparation. No public version has been released yet."
+    ]
+  ]
+}
