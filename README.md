@@ -23,3 +23,6 @@ Finalize its privacy disclosures based on actual SDK behavior, audience, data ha
 
 ## Game catalog and icons
 The homepage and individual game pages use horizontal scroll shelves with arrow buttons and native touch/trackpad scrolling. Add a card to the appropriate shelf; buttons automatically enable when more cards overflow. Replace `games/boardgalaxy/icon.svg` and files under `games/boardgalaxy/icons/` with your final artwork (or update image paths to PNG/WebP). Current SVGs are temporary letter-mark placeholders. For future games, add an icon in each game's folder, link the detail page, and add Google Play or Apple App Store links only for platforms with actual listings. The main catalog is not platform-specific.
+
+## Screenshots
+The BoardGalaxy detail page includes six labeled screenshot placeholders in a keyboard-accessible horizontal shelf. Put actual store screenshots in `games/boardgalaxy/screenshots/` and replace the placeholder block in each figure with an image (`loading="lazy"`, descriptive alt text, and optional link to the full-size image). Keep the figure caption. Use the same pattern for future games.
