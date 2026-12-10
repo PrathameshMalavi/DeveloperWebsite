@@ -1,5 +1,22 @@
-# BoardGalaxy developer website
-Deploy this public user-site repository via GitHub Pages using the GitHub Actions workflow.
-Before using for Play review: replace draft privacy/terms text after checking actual SDK data handling, audience, retention and rights; add a confirmed public support email. Obtain the exact personalized app-ads.txt line from AdMob and save it as root app-ads.txt (not included because publisher ID is unknown). Website: https://prathameshmalavi.github.io/. Add app-ads.txt directly at the repository root. Verify the HTTPS site and root file after deployment.
+# Prathamesh Malavi — Developer Website
 
-To publish a game, add its card to the homepage and link its title and Game info button to games/<slug>/index.html. Replace the disabled Google Play buttons on the homepage and game page with the actual listing link once available. Add only confirmed upcoming games and release dates.
+Official developer portfolio and central catalog for independent mobile games and future apps.
+
+## Website
+https://prathameshmalavi.github.io/
+
+## Structure
+- Homepage: developer profile, game catalog and upcoming releases.
+- `games/<slug>/`: individual game information, store links and game-specific policies.
+- `support.html`: developer support.
+- `styles.css`: shared responsive styling.
+- `app-ads.txt`: add at the root using the exact authorized seller entries from AdMob.
+
+## Adding a game
+Create a dedicated directory under `games/`, add its information and applicable privacy policy and terms, then link its card from the homepage. Enable its Google Play download button once the real listing is available. List only confirmed upcoming titles and release dates.
+
+## Deployment
+GitHub Actions deploys the public user-site repository to GitHub Pages.
+
+## Before publishing an app
+Finalize its privacy disclosures based on actual SDK behavior, audience, data handling and retention. Confirm public support contact details, verify store links and validate the live website and root app-ads.txt file.
