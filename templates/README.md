@@ -1,0 +1,3 @@
+# Reusable game page template
+
+Copy the HTML structure from `templates/game-page.html.txt` into `games/<slug>/index.html`. Replace TITLE, DESCRIPTION and CONTENT placeholders. The header, footer, skip link, shared CSS and catalog JavaScript remain consistent. The relative paths assume the page is two directories below the root. Use BoardGalaxy as the working reference for hero, store links, screenshot shelf, modes shelf and policy links. Keep store placeholders non-interactive until actual store URLs exist. Each game must have its own applicable policies.
