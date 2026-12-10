@@ -26,3 +26,6 @@ The homepage and individual game pages use horizontal scroll shelves with arrow 
 
 ## Screenshots
 The BoardGalaxy detail page includes six labeled screenshot placeholders in a keyboard-accessible horizontal shelf. Put actual store screenshots in `games/boardgalaxy/screenshots/` and replace the placeholder block in each figure with an image (`loading="lazy"`, descriptive alt text, and optional link to the full-size image). Keep the figure caption. Use the same pattern for future games.
+
+## Reusable game pages
+Use `templates/game-page.html.txt` for the common header, footer, skip link and shared assets. Use the existing BoardGalaxy content sections as the reusable card and gallery pattern. See `templates/README.md`. Both Google Play and Apple App Store placeholders are non-clickable until actual listings become available.
