@@ -29,3 +29,6 @@ The BoardGalaxy detail page includes six labeled screenshot placeholders in a ke
 
 ## Reusable game pages
 Use `templates/game-page.html.txt` for the common header, footer, skip link and shared assets. Use the existing BoardGalaxy content sections as the reusable card and gallery pattern. See `templates/README.md`. Both Google Play and Apple App Store placeholders are non-clickable until actual listings become available.
+
+## Data-driven build
+Edit `games/<slug>/game.json` and add its assets and policies. Run `node scripts/build.mjs` from the repository root; GitHub Actions runs it before deployment. Shared templates generate the catalog and every game detail page. Set `upcoming: true` for upcoming titles; set store URLs when available. Optional arrays: screenshots (caption, image, alt), modes, facts, faq, changelog. Theme preferences are stored locally; no analytics added. Generated markup is static and readable without JavaScript. Do not edit generated game pages directly.
