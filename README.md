@@ -1,0 +1,3 @@
+# BoardGalaxy developer website
+Deploy as a public project repository DeveloperWebsite, from main / (root), using GitHub Pages settings.
+Before using for Play review: replace draft privacy/terms text after checking actual SDK data handling, audience, retention and rights; add a confirmed public support email. Obtain the exact personalized app-ads.txt line from AdMob and save it as root app-ads.txt (not included because publisher ID is unknown). Project Pages URL: https://prathameshmalavi.github.io/DeveloperWebsite/. AdMob crawls the hostname root, so use a separate user site at PrathameshMalavi.github.io or another root-capable domain for app-ads.txt. Do not submit the project-path app-ads.txt as verified. Verify the HTTPS site and root file after deployment.
