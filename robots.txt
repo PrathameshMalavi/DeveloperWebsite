@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prathameshmalavi.github.io/sitemap.xml
